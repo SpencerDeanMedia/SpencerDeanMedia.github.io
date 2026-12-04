@@ -27,9 +27,9 @@ body {
 .header {
   position: fixed;
   width: 100%;
-    width: 100%;
+  width: 100%;
   left: 0;
-  padding: 4rem 15%;
+  padding: 2rem 15%;
   background: rgba(0, 0, 0, 0.3);
   backdrop-filter: blur(10px);
   display: flex;
@@ -309,7 +309,7 @@ section {
 .project-card img {
   max-width: 300px;
   border-radius: 2rem;
-    border-radius: 2rem;
+  border-radius: 2rem;
 }
 
 .project-card h3 {
@@ -322,6 +322,15 @@ section {
 
 .contact {
   background-color: var(--bg-color);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  width: 100%;
+  padding: 8rem 5% 5rem;
+  margin: 0;
+  gap: 2rem;
 }
 
 .contact h2 {
@@ -329,67 +338,76 @@ section {
   color: var(--text-color);
 }
 
-.contact form {
-  display: flex;
+.contact p{
+font-size: 1.8rem;
+}
+
+.contact a {
+  font-size: 4rem;
+  color: var(--bg-color);
+  box-shadow: none;
+  transition: 0.3 sec ease-in-out;
+}
+
+.contact a:hover {
+  background-color: var(--bg-color);
+  color: var(--main-color);
+  border-color: var(--main-color);
+  border-width: 5px;
+  box-shadow: 0 0 10px var(--main-color);
+  transform: scale(1.0);
+}
+
+
+.contact .btn {
+    display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
   align-items: center;
-  justify-content: center;
-  gap: 3rem;
-  margin: 5rem 0;
-  text-align: center;
+  gap: 2.5rem;
 }
-.contact form .input-box input,
-.contact form textarea{
-  width: 100%;
-  padding: 2.5rem;
-  font-size: 1.8rem;
-  color: var(--text-color);
+.footer {
   background-color: var(--second-bg-color);
-  border-radius: 2rem;
-  border: 2px solid var(--main-color);
-  margin: 1.5rem 0;
-  resize: none;
+  padding: 50px 0;
 }
 
-.footer{
-  background-color: var(--second-bg-color);
-padding: 50px 0;
-}
-.footer .social-icons{
+.footer .social-icons {
   text-align: center;
   font-size: 1.8rem;
 }
 
-.footer ul{
+.footer ul {
   text-align: center;
   font-size: 1.8rem;
 }
-.footer ul li{
+
+.footer ul li {
   display: inline-block;
   margin: 20px;
 }
 
-.footer ul li a{
+.footer ul li a {
   color: white;
   border-bottom: 3px solid transparent;
   transition: 0.3s ease-in-out;
 }
 
-.footer ul li a:hover{
+.footer ul li a:hover {
   color: var(--main-color);
   border-bottom: 3px solid var(--main-color);
 }
 
-.footer .copyright{
+.footer .copyright {
   text-align: center;
   margin-top: 40px;
   font-size: 16px;
 }
 
-@media(max-width: 1285px){
-  #menu-icon{
+@media(max-width: 1285px) {
+  #menu-icon {
     display: block;
   }
-  .navbar{
+
+  .navbar {
     position: absolute;
     top: 100%;
     right: 0;
@@ -401,32 +419,71 @@ padding: 50px 0;
     border-bottom: 2px solid var(--main-color);
     display: none;
   }
-  .navbar a{
+
+  .navbar a {
     display: block;
     font-size: 2rem;
     margin: 3rem 0;
     color: var(--text-color)
   }
-  .navbar.active{
+
+  .navbar.active {
     display: block;
   }
-  .gradient-btn{
+
+  .gradient-btn {
     display: none;
   }
-.home{
-flex-direction: column-reverse;
-margin: 5rem 0;
-gap: 5rem;
-}
-.home-content{
-align-items: center;
-text-align: center;
-}
-.home-img img{
-  width: 56vw;
-}
-.contact form{
-  flex-direction: column;
-}
 
+  .home {
+    flex-direction: column-reverse;
+    margin: 5rem 0;
+    gap: 5rem;
+  }
+
+  .home-content {
+    align-items: center;
+    text-align: center;
+  }
+
+  .home-img img {
+    width: 56vw;
+  }
+
+  .contact {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    width: 100%;
+    padding: 8rem 5% 5rem;
+    margin: 0;
+    gap: 2rem;
+  }
+
+  .contact p {
+    font-size: 2rem;
+    margin: 0;
+    max-width: 90%;
+  }
+
+  .contact-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+  }
+
+  .contact-buttons .btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .header {
+    position: fixed;
+    top: 0%;
+  }
 }
