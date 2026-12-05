@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Portfolio Website</title>
+  <title>Spencer Dean Media</title>
   <link rel="stylesheet" href="style.css" />
   <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -12,6 +12,7 @@
   <link
     href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
     rel="stylesheet">
+  <link rel="icon" type="image/png" href="/favicon.png">
 </head>
 
 <body>
@@ -25,8 +26,8 @@
 
     <nav class="navbar">
       <a href="#home">Home</a>
-      <a href="#toolkit">Toolkit</a>
       <a href="#projects">Projects</a>
+      <a href="#toolkit">Toolkit</a>
       <a href="#contact"><span>Contact Me</span></a>
     </nav>
 
@@ -65,11 +66,94 @@
     </div>
 
 
-
     <div class="home-img">
-      <img src="Headshot.jpg" alt="" />
+      <img src="media/Headshot.jpg" alt="" />
     </div>
   </section>
+  <section class="projects" id="projects">
+    <h2 class="heading">Featured Projects</h2>
+
+    <div class="projects-box">
+
+      <div class="project-card">
+        <iframe src="https://www.youtube.com/embed/mtj-A9G9oE8" title="15 Sec Ad" frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen>
+        </iframe>
+          frameborder="0"
+          Your browser does not support HTML video.
+        </video>
+        <h3>15 Second Ad</h3>
+        <p>An Ad that clearly communicates the message in a short amount of time</p>
+        <p><span>Engaging Video Editing
+            - Motion Graphics
+            - Color Grading
+            - Audio/Music Editing
+          </span></p>
+      </div>
+
+      <div class="project-card">
+        <iframe src="https://www.youtube.com/embed/3ibsIzky7_Q" title="Gimme Some Time - Lyric Video" frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen>
+        </iframe>
+        <h3>Lyric Video - Gimme Some Time</h3>
+        <p>An independently produced lyric video combining original music, visual design, and motion graphics.</p>
+        <p><span>Video editing and animation
+            - Graphic design
+            - Original music production
+            - Audio recording, mixing, and mastering</span></p>
+      </div>
+
+      <div class="project-card">
+        <iframe src="https://www.youtube.com/embed/37SYv3NZ884" title="How I Make Lyric Videos as an Independent Artist"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen>
+        </iframe>
+        <h3>How To-Tutorial Video</h3>
+        <p>A look at how I made the lyric video for 'Gimme Some Time' from creative concept, to the final edit</p>
+        <p><span>Creative Concept Development
+            - Troubleshooting
+            - Video editing
+            - Graphic design
+            - Audio/Music Editing</span></p>
+
+      </div>
+
+      <div class="project-card">
+        <iframe src="https://www.youtube.com/embed/JyXTq9uTxg8" title="Dark Side of the Moon Behind the Tech 1"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen>
+        </iframe>
+        <h3>Interviews</h3>
+        <p>Documentary-style interviews about the production of a concert</p>
+         <p><span>Interview Set up
+            - Interview Editing
+            - Motion Graphics (lower-thirds, etc.)
+            - Live Production
+            - Audio/Music Editing</span></p>
+
+      </div>
+
+      <div class="project-card">
+        <iframe class="vertical-video" src="https://www.youtube.com/embed/VI5wp-Y5XdE" title="Spotify Canvas Reel" frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen>
+        </iframe>
+        <h3>Spotify Canvas-Reel</h3>
+        <p>I created these 8 second loops using my own footage and graphic elements</p>
+        <p><span>
+            Motion Graphics
+            - Photo Editing
+            - Video Editing
+            - Audio Editing, Recording, Mixing, and Mastering</span></p>
+
+      </div>
+    </div>
+  </section>
+
 
   <section class="toolkit" id="toolkit">
     <h2 class="heading">Toolkit</h2>
@@ -79,10 +163,9 @@
         <div class="toolkit-info">
           <i class="bx bx-music"></i>
           <h4>Audio</h4>
-          <p>Adobe Photoshop is a raster graphics editor developed and published by Adobe Inc. for Windows and macOS. It
-            was originally created in 1988 by Thomas and John Knoll. Since then, this software has become the industry
-            standard not only in raster graphics editing, but in digital art as a whole.</p>
-
+          <p>Pro Tools</p>
+          <p>Cubase</p>
+          <p>Melodyne</p>
         </div>
       </div>
 
@@ -90,10 +173,11 @@
         <div class="toolkit-info">
           <i class="bx bx-camera-movie"></i>
           <h4>Video</h4>
-          <p>Adobe Premiere Pro is a video editing software developed and published by Adobe Inc. for Windows and macOS.
-            It was originally created in 1991 by Adobe Systems. Since then, this software has become the industry
-            standard for video editing.</p>
-
+          <p>Adobe Premiere</p>
+          <p>Adobe After Effects</p>
+          <p>Davinci Resolve</p>
+          <p>Blender</p>
+          <p>OBS</p>
         </div>
       </div>
 
@@ -101,80 +185,31 @@
         <div class="toolkit-info">
           <i class="bx bx-screenshot"></i>
           <h4>Graphic Design</h4>
-          <p>Adobe Photoshop is a raster graphics editor developed and published by Adobe Inc. for Windows and macOS. It
-            was originally created in 1988 by Thomas and John Knoll. Since then, this software has become the industry
-            standard not only in raster graphics editing, but in digital art as a whole.</p>
+          <p>Adobe Photoshop</p>
+          <p>Adobe Illustrator</p>
+          <p>Adobe InDesign</p>
+        </div>
+      </div>
 
+      <div class="toolkit-box">
+        <div class="toolkit-info">
+          <i class="bx bx-walk"></i>
+          <h4>Live Production</h4>
+          <p>Live Sound</p>
+          <p>FOH Mixing</p>
+          <p>Video Switching</p>
+          <p>Camera Operation</p>
         </div>
       </div>
     </div>
 
   </section>
 
-  <section class="projects" id="projects">
-    <h2 class="heading">Featured Projects</h2>
-
-    <div class="projects-box">
-
-      <div class="project-card">
-        <img src="project1.jpg" alt="" />
-        <h3>Project 1</h3>
-        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed euismod, nunc ut laoreet tincidunt, nunc nisl
-          aliquam
-          nunc, eget aliquam nisl nunc vel nisl.</p>
-
-      </div>
-
-      <div class="project-card">
-        <img src="project2.jpg" alt="" />
-        <h3>Project 2</h3>
-        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed euismod, nunc ut laoreet tincidunt, nunc nisl
-          aliquam
-          nunc, eget aliquam nisl nunc vel nisl.</p>
-
-      </div>
-
-      <div class="project-card">
-        <img src="project3.jpg" alt="" />
-        <h3>Project 3</h3>
-        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed euismod, nunc ut laoreet tincidunt, nunc nisl
-          aliquam
-          nunc, eget aliquam nisl nunc vel nisl.</p>
-
-      </div>
-
-      <div class="project-card">
-        <img src="project4.jpg" alt="" />
-        <h3>Project 4</h3>
-        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed euismod, nunc ut laoreet tincidunt, nunc nisl
-          aliquam
-          nunc, eget aliquam nisl nunc vel nisl.</p>
-
-      </div>
-
-      <div class="project-card">
-        <img src="project5.jpg" alt="" />
-        <h3>Project 5</h3>
-        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed euismod, nunc ut laoreet tincidunt, nunc nisl
-          aliquam
-          nunc, eget aliquam nisl nunc vel nisl.</p>
-
-      </div>
-
-      <div class="project-card">
-        <img src="project6.jpg" alt="" />
-        <h3>Project 6</h3>
-        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed euismod, nunc ut laoreet tincidunt, nunc nisl
-          aliquam
-          nunc, eget aliquam nisl nunc vel nisl.</p>
-
-      </div>
-    </div>
-  </section>
 
   <section class="contact" id="contact">
     <h2 class="heading">Contact <span>Me</span></h2>
-    <p>Feel free to email me or message me on LinkedIn!</p>
+    <p>Feel free to email me or message me with any questions</p>
+    <p><span>spencerallandean@gmail.com</span></p>
     <a href="mailto:spencerallandean@gmail.com" class="btn">
       <i class="bx bx-mail-send"></i>
     </a>
